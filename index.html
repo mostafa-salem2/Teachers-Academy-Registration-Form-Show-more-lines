@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Teachers Academy</h1>
+    <p>Fill in the form below to register for the academy</p>
+
+    <form>
+        <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required="" minlength="3" fdprocessedid="e2shi">
+      <br>
+      <br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="example@mail.com" required="" fdprocessedid="asej3n">
+      <br>
+      <br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="20" max="60" placeholder="e.g. 28" required="" fdprocessedid="wk1tka">
+      <br>
+      <br>
+
+      <label for="phone">Mobile Number:</label><br>
+      <input type="tel" id="phone" name="phone" pattern="01[0-9]{9}" placeholder="01xxxxxxxxx" required="" fdprocessedid="g2mi4">
+      <br>
+      <br>
+
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob">
+      <br>
+      <br>
+
+      <label for="gender">Gender:</label><br>
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label><br><br>
+
+      <label for="photo">Upload Personal Photo:</label><br>
+      <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+    </fieldset>
+     <br>
+
+
+     <fieldset>
+      <legend>Qualification</legend>
+
+      <label for="graduation">Graduation / Faculty:</label><br>
+      <input type="text" id="graduation" name="graduation" list="faculties" placeholder="e.g. Faculty of Education" fdprocessedid="qljhbi"><br><br>
+
+      <datalist id="faculties">
+        <option value="Faculty of Education">
+        </option><option value="Faculty of Arts">
+        </option><option value="Faculty of Science">
+        </option><option value="Faculty of Languages">
+      </option></datalist>
+
+      <label for="gradyear">Graduation Year:</label><br>
+      <input type="number" id="gradyear" name="gradyear" min="1990" max="2026" placeholder="e.g. 2022" fdprocessedid="g65od">
+      <br>
+      <br>
+
+      <label for="grade">Graduation Grade:</label><br>
+      <select name="grade" id="grade" fdprocessedid="usdin5">
+        <option value="Excellent">Excellent</option>
+        <option value="Very Good">Very Good</option>
+        <option value="Good">Good</option>
+        <option value="Pass">Pass</option>
+      </select><br><br>
+
+      <label for="experience">Years of Teaching Experience: <output id="expOutput">0</output></label>
+      <br>
+      <input type="range" id="experience" name="experience" min="0" max="20" value="0" oninput="expOutput.value = experience.value">
+      <br>
+      <br>
+
+      <label for="cv">Upload CV (PDF):</label><br>
+      <input type="file" id="cv" name="cv" accept=".pdf">
+      <br>
+      <br>
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Course Selection</legend>
+
+      <input type="radio" id="course1" name="course" value="Teaching Methods">
+      <label for="course1">Teaching Methods</label>
+      <br>
+
+      <input type="radio" id="course2" name="course" value="Classroom Management">
+      <label for="course2">Classroom Management</label>
+      <br>
+
+      <input type="radio" id="course3" name="course" value="Early Childhood Education">
+      <label for="course3">Early Childhood Education</label>
+      <br>
+
+      <input type="radio" id="course4" name="course" value="Special Needs Education">
+      <label for="course4">Special Needs Education</label>
+      <br>
+      <br>
+
+      <label for="subjects">Subjects you can teach (select multiple):</label>
+      <br>
+      <select name="subjects" id="subjects" multiple="" size="5" fdprocessedid="4uc6ra">
+        <option value="Math">Math</option>
+        <option value="Science">Science</option>
+        <option value="English">English</option>
+        <option value="Arabic">Arabic</option>
+        <option value="Art">Art</option>
+      </select><br><br>
+    </fieldset>
+    <br>
+
+
+    <fieldset>
+      <legend>Preferred Study Days &amp; Time</legend>
+
+      <input type="checkbox" id="sat" name="days" value="Saturday">
+      <label for="sat">Saturday</label><br>
+
+      <input type="checkbox" id="mon" name="days" value="Monday">
+      <label for="mon">Monday</label>
+      <br>
+
+      <input type="checkbox" id="wed" name="days" value="Wednesday">
+      <label for="wed">Wednesday</label>
+      <br>
+
+      <input type="checkbox" id="thu" name="days" value="Thursday">
+      <label for="thu">Thursday</label>
+      <br>
+      <br>
+
+      <label for="starttime">Preferred Start Time:</label>
+      <br>
+      <input type="time" id="starttime" name="starttime">
+      <br>
+      <br>
+    </fieldset>
+    <br>
+
+
+    <fieldset>
+      <legend>Why do you want to join?</legend>
+      <textarea name="reason" rows="4" cols="40" placeholder="Tell us a bit about yourself..."></textarea>
+    </fieldset>
+    <br>
+
+
+    <fieldset>
+      <legend>Preferred Branch</legend>
+      <select name="branch" fdprocessedid="u7qn9m">
+        <option value="Cairo Branch">Cairo Branch</option>
+        <option value="Alexandria Branch">Alexandria Branch</option>
+        <option value="Online">Online</option>
+      </select>
+    </fieldset>
+    <br>
+
+
+    <fieldset>
+      <legend>Additional Settings</legend>
+
+      <label for="favcolor">Favorite Highlight Color:</label>
+      <br>
+      <input type="color" id="favcolor" name="favcolor" value="#ffcc00">
+      <br>
+      <br>
+
+      <label for="joindate">Preferred Join Date:</label><br>
+      <input type="date" id="joindate" name="joindate">
+      <br>
+      <br>
+
+      <input type="checkbox" id="terms" name="terms" required="">
+      <label for="terms">I agree to the academy's terms and conditions</label>
+      <br>
+      <br>
+    </fieldset>
+    <br>
+
+
+    <button class="pt1" type="submit" fdprocessedid="sqm3y9">Submit Registration</button>
+    <button type="reset" fdprocessedid="nadmov">Clear Form</button>
+
+
+    </form>
+</body>
+</html>
